@@ -1,2 +1,3 @@
-# pytest-api-automation-framework
-This project demonstrates a scalable approach to API automation and reflects real-world testing practices.
+# Pytest API Automation Framework
+
+This is a sample API automation framework built using Python and Pytest.
